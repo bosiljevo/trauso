@@ -1,5 +1,7 @@
-name: Release
+name: Releasename: Release
+
 on:
+  workflow_dispatch:
   push:
     tags:
       - 'v*'
